@@ -1,3 +1,4 @@
+//William David Olaya Rojas, Jose Manuel Vargas Hernandez
 #include <iostream>
 #include <cmath>
 
